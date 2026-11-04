@@ -1,4 +1,11 @@
-# 🐍 S1 HMPTI UKSW - Snake Game
+# Hi there, I'm Nathanael Zamora Satria Nugroho 👋
+
+Full-stack developer (Python, Node.js, TS) | Intern @ PT Cipta Sistem Solusindo | CS Student @ UKSW | Semarang, Indonesia
+
+- 🔭 I’m currently working on web & mobile projects
+- 🌱 I’m learning system design, DevOps, and AI integration
+- 💬 Ask me about Python, FastAPI, Next.js, or TypeScript
+- 📫 Reach me at nathanaelzamora.business@gmail.com
 
 A modern, visually stunning Snake game built with Python and Pygame featuring smooth animations, particle effects, and beautiful UI design.
 
